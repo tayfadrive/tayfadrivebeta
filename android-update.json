@@ -1,7 +1,7 @@
 {
-  "version": "1.0.10-beta",
-  "versionCode": 11,
+  "version": "1.0.11-beta",
+  "versionCode": 12,
   "downloadUrl": "https://github.com/tayfadrive/tayfadrivebeta/releases/latest/download/TayfaDrive.apk",
   "forceUpdate": false,
-  "message": "Ana ekran widget’ları ayrılan alana uyum sağlıyor. Fişi saklarken dolum kilometresini ekleyebilir, daha sonra düzenleyebilirsiniz."
+  "message": "Sürüşlerini etikete göre filtrele, bakım hatırlatmasından kayıt aç ve elektrikli şarjda ev ile istasyon maliyetini karşılaştır."
 }
