@@ -1,7 +1,7 @@
 {
-  "version": "1.0.11-beta",
-  "versionCode": 12,
+  "version": "1.0.12-beta",
+  "versionCode": 13,
   "downloadUrl": "https://github.com/tayfadrive/tayfadrivebeta/releases/latest/download/TayfaDrive.apk",
   "forceUpdate": false,
-  "message": "Sürüşlerini etikete göre filtrele, bakım hatırlatmasından kayıt aç ve elektrikli şarjda ev ile istasyon maliyetini karşılaştır."
+  "message": "Sürüşler için özel etiket oluştur, düzenle veya sil. Canlı kilometre taraması daha hızlı yeniden deniyor."
 }
