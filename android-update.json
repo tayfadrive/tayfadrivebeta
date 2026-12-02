@@ -1,7 +1,7 @@
 {
-  "version": "1.0.12-beta",
-  "versionCode": 13,
+  "version": "1.0.13-beta",
+  "versionCode": 14,
   "downloadUrl": "https://github.com/tayfadrive/tayfadrivebeta/releases/latest/download/TayfaDrive.apk",
   "forceUpdate": false,
-  "message": "Sürüşler için özel etiket oluştur, düzenle veya sil. Canlı kilometre taraması daha hızlı yeniden deniyor."
+  "message": "Sürüş rotalarını oynat ve haritalı görsel olarak paylaş. Yakıt geçmişini tek panelden filtrele, bakım sonrası hatırlatmanı isteğe bağlı tamamla."
 }
