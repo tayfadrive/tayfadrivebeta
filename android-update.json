@@ -1,7 +1,9 @@
 {
-  "version": "1.0.14-beta",
-  "versionCode": 16,
+  "version": "1.0.15-beta",
+  "versionCode": 19,
   "downloadUrl": "https://github.com/tayfadrive/tayfadrivebeta/releases/latest/download/TayfaDrive.apk",
   "forceUpdate": false,
-  "message": "Dijital OBD kokpitini üç temada kullan, servis raporunu PDF olarak kaydet. Bekleyen sürüş kilometresi ve ZIP birleştirmede fişlerin korunması iyileştirildi."
+  "message": "Garaj Asistanı artık sohbet ediyor. Bekleyen sürüşleri tek seferde onayla, yanlış araca işleneni taşı. Yedek hatırlatması, izinler ekranı ve yenilenen widget görünümü eklendi.",
+  "sizeBytes": 182204691,
+  "sha256": "efac8497b9861525b31221039d106704033310cd51783cd0f21a2c4a3bca3320"
 }
