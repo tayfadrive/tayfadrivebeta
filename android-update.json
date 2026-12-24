@@ -1,9 +1,9 @@
 {
-  "version": "1.0.15-beta",
-  "versionCode": 19,
+  "version": "1.0.16-beta",
+  "versionCode": 20,
   "downloadUrl": "https://github.com/tayfadrive/tayfadrivebeta/releases/latest/download/TayfaDrive.apk",
   "forceUpdate": false,
   "message": "Garaj Asistanı artık sohbet ediyor. Bekleyen sürüşleri tek seferde onayla, yanlış araca işleneni taşı. Yedek hatırlatması, izinler ekranı ve hava durumlu yeni widget eklendi.",
-  "sizeBytes": 182204691,
-  "sha256": "ad98e7d1491487fb6feda92967f92b8b1093d626a6db111442d3d7c1c59d16bc"
+  "sizeBytes": 182384915,
+  "sha256": "7df7b0e4fcf9f19ba1d54d1d8fa71229e8d93f795eb36ca2d2636de3a2d482fe"
 }
