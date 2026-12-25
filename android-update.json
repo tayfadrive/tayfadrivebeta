@@ -1,9 +1,9 @@
 {
-  "version": "1.0.16-beta",
-  "versionCode": 20,
+  "version": "1.0.17-beta",
+  "versionCode": 21,
   "downloadUrl": "https://github.com/tayfadrive/tayfadrivebeta/releases/latest/download/TayfaDrive.apk",
   "forceUpdate": false,
-  "message": "Garaj Asistanı artık sohbet ediyor. Bekleyen sürüşleri tek seferde onayla, yanlış araca işleneni taşı. Yedek hatırlatması, izinler ekranı ve hava durumlu yeni widget eklendi.",
-  "sizeBytes": 182384915,
-  "sha256": "7df7b0e4fcf9f19ba1d54d1d8fa71229e8d93f795eb36ca2d2636de3a2d482fe"
+  "message": "Yedek birleştirirken kayıtların çoğalması ve noktayla yazılan tutarların büyümesi giderildi. Şarj giderleri ana sayfaya eklendi, hatırlatma bildirimleri ve sürüş takibi düzeltildi.",
+  "sizeBytes": 182466835,
+  "sha256": "6798f286db7d5aaf6ef327d0efb691f03442757bd1c474c59b17d66e94db1c73"
 }
