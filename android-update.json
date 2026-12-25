@@ -1,9 +1,9 @@
 {
-  "version": "1.0.17-beta",
-  "versionCode": 21,
+  "version": "1.0.18-beta",
+  "versionCode": 22,
   "downloadUrl": "https://github.com/tayfadrive/tayfadrivebeta/releases/latest/download/TayfaDrive.apk",
   "forceUpdate": false,
-  "message": "Yedek birleştirirken kayıtların çoğalması ve noktayla yazılan tutarların büyümesi giderildi. Şarj giderleri ana sayfaya eklendi, hatırlatma bildirimleri ve sürüş takibi düzeltildi.",
+  "message": "Yanlışlıkla onayladığın sürüşü artık silebilirsin. Hatırlatma erteleme, garajdan kaldırılan araçlar, raporlar, yakıt kilometresi ve yedek geri yükleme düzeltildi.",
   "sizeBytes": 182466835,
-  "sha256": "6798f286db7d5aaf6ef327d0efb691f03442757bd1c474c59b17d66e94db1c73"
+  "sha256": "3359c908cd83af81420769348f809f095d7e0fbee94d3eed1e8c96e96ad31682"
 }
