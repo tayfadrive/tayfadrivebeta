@@ -1,9 +1,9 @@
 {
-  "version": "1.0.19-beta",
-  "versionCode": 23,
+  "version": "1.0.20-beta",
+  "versionCode": 24,
   "downloadUrl": "https://github.com/tayfadrive/tayfadrivebeta/releases/latest/download/TayfaDrive.apk",
   "forceUpdate": false,
-  "message": "Şifreli ve otomatik yedek, elle sürüş ekleme, kilometreye göre bildirim ve raporda tarih aralığı geldi. İlk açılış hızlandı, hesaplama ve hatırlatma hataları giderildi.",
-  "sizeBytes": 183516175,
-  "sha256": "686983e3c2a455d008ceba04aacf74d493abdbf174e2121cdace68fa2aa490d2"
+  "message": "Bilinen Sorunlar, hata kodu açıklamaları ve Bluetooth LE OBD cihaz araması geldi. Toplu sürüş onayı kilometreyi de günceller. Motosiklete özel görseller eklendi, uygulama boyutu yarıya indi.",
+  "sizeBytes": 96407496,
+  "sha256": "54eaeddbe67133af56dd53f6b81045e635d160a680b4ca8e0f48525711682884"
 }
